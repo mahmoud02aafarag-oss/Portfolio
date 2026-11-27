@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="loading">
+
+<main class="wrap" id="project"></main>
+
+<script src="vendor/swiper-bundle.min.js"></script>
+<script src="assets/common.js"></script>
+<script>
+App.loadData().then(({S,P})=>{
+const {$,esc,arrow,src,reduce}=App;
+const key=new URLSearchParams(location.search).get('p')||decodeURIComponent(location.hash.slice(1));
+let i=P.findIndex(p=>p.slug===key);
+if(i<0)i=0;
+const p=P[i];
+App.chrome(S,{id:'project',title:p?p.title:'Project'});
+if(!p){$('#project').innerHTML='<div class="page-head"><h1>No projects yet.</h1></div>';App.start();return}
+
+const icon={
+  link:'<svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>',
+  file:'<svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M12 12v6M9 15l3 3 3-3"/></svg>',
+  play:'<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>'
+};
+// turn YouTube / Vimeo links into players; anything else becomes a link card
+const embed=u=>{u=String(u||'').trim();if(!u)return'';
+  let m=u.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);
+  if(m)return`<div class="video"><iframe src="https://www.youtube.com/embed/${m[1]}?rel=0" title="Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+  m=u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if(m)return`<div class="video"><iframe src="https://player.vimeo.com/video/${m[1]}" title="Video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>`;
+  return`<a class="video link" href="${esc(u)}" target="_blank" rel="noopener">${icon.play} Watch video ${arrow}</a>`};
+const label=(x,fallback)=>typeof x==='string'?fallback:(x.label||fallback);
+const linkUrl=x=>typeof x==='string'?x:(x.url||'');
+const fileUrl=x=>src(typeof x==='string'?x:(x.file||''));
+
+const meta=[['Project type',p.type],['Client',p.client],['Role',p.role],['Agency',p.agency],['Year',p.year],['Category',p.categories.join(', ')]].filter(r=>r[1]);
+const links=p.links.filter(linkUrl),files=p.files.filter(fileUrl);
+const gallery=p.gallery.filter(g=>g&&g!==p.cover);
+const desc=String(p.description||p.summary||'').split(/\n\s*\n|\n/).filter(Boolean);
+const prev=P[(i-1+P.length)%P.length],next=P[(i+1)%P.length];
+const related=P.filter(x=>x!==p).sort((a,b)=>b.categories.filter(c=>p.categories.includes(c)).length-a.categories.filter(c=>p.categories.includes(c)).length).slice(0,6);
+const href=x=>`project.html?p=${encodeURIComponent(x.slug)}`;
+
+$('#project').innerHTML=`
+  <div class="p-cover" data-zoom="${esc(p.cover)}"><img src="${esc(p.cover)}" alt="${esc(p.title)}"></div>
+  <div class="p-body">
+    <div>
+      <h1 class="split">${esc(p.title)}</h1>
+      <div class="p-desc">${desc.map((t,k)=>`<p class="fu" style="--d:${.2+k*.1}s">${esc(t)}</p>`).join('')}</div>
+      ${(links.length||files.length)?`<div class="p-actions fu">
+        ${links.map(l=>`<a class="chip" href="${esc(linkUrl(l))}" target="_blank" rel="noopener">${icon.link}${esc(label(l,'Open link'))}</a>`).join('')}
+        ${files.map(f=>`<a class="chip file" href="${esc(fileUrl(f))}" target="_blank" rel="noopener">${icon.file}${esc(label(f,'Download file'))}</a>`).join('')}
+      </div>`:''}
+    </div>
+    ${meta.length?`<dl class="p-meta fl">${meta.map(([k,v])=>`<div><dt>${k}:</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
+  </div>
+  ${gallery.length?`<div class="p-section"><h2 class="split">Gallery</h2><div class="gallery">${gallery.map((g,k)=>`<a class="fu" style="--d:${(k%3)*.12}s" href="${esc(g)}" data-zoom="${esc(g)}"><img src="${esc(g)}" alt="" loading="lazy"></a>`).join('')}</div></div>`:''}
+  ${p.videos.length?`<div class="p-section"><h2 class="split">Videos</h2><div class="videos fu">${p.videos.map(embed).join('')}</div></div>`:''}
+  ${P.length>1?`<div class="p-nav">
+    <a href="${href(prev)}"><small>← PREV</small><b>${esc(prev.title)}</b></a>
+    <a class="all" href="portfolio.html" aria-label="All projects"><svg viewBox="0 0 20 20"><rect x="1" y="1" width="7" height="7"/><rect x="12" y="1" width="7" height="7"/><rect x="1" y="12" width="7" height="7"/><rect x="12" y="12" width="7" height="7"/></svg></a>
+    <a class="next" href="${href(next)}"><small>NEXT →</small><b>${esc(next.title)}</b></a>
+  </div>`:''}
+  ${related.length?`<div class="p-section related"><h2 class="split">More <span class="script">work.</span></h2>
+    <div class="swiper rel-swiper drag-area fu"><div class="swiper-wrapper">${related.map(x=>`<div class="swiper-slide">${App.card(x)}</div>`).join('')}</div></div>
+    <div class="c-dots rel-dots"></div></div>`:''}
+`;
+if(typeof Swiper!=='undefined'&&related.length)new Swiper('.rel-swiper',{speed:900,spaceBetween:24,slidesPerView:1.15,
+  autoplay:reduce?false:{delay:4500,disableOnInteraction:false,pauseOnMouseEnter:true},
+  pagination:{el:'.rel-dots',clickable:true},breakpoints:{640:{slidesPerView:2},1024:{slidesPerView:3}}});
+App.start();
+});
+</script>
+</body>
+</html>

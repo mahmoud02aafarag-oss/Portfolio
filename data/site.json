@@ -1,0 +1,81 @@
+{
+  "name": "Mahmoud Farag",
+  "title": "Mahmoud Farag | Senior Copywriter",
+  "description": "Senior Copywriter, Creative Content Strategist and Brand Storyteller. 4+ years, 50+ brands across Egypt and the GCC.",
+  "cv": "",
+  "hero": [
+    {
+      "image": "img/me.jpg",
+      "position": "center 20%",
+      "role": "Senior Copywriter | Creative Content Strategist | Brand Storyteller",
+      "heading": "Words That Build Brands",
+      "text": "Senior copywriter with 4+ years of campaigns for 50+ brands across Egypt and the GCC: Saudi Arabia, UAE and Iraq."
+    },
+    {
+      "image": "img/session.jpg",
+      "position": "center 35%",
+      "role": "Scriptwriting | Campaigns | Content Calendars",
+      "heading": "Scripts for UGC, EGC and TV",
+      "text": "From concept to final script: commercials, video, podcast cutdowns and content calendars for multi-country campaigns."
+    },
+    {
+      "image": "img/work-1.jpg",
+      "position": "center 40%",
+      "role": "Arabic (Native) | English (Professional)",
+      "heading": "Every Market Gets Its Own Voice",
+      "text": "Copy in Fusha, Egyptian, Saudi, Iraqi and Kuwaiti Arabic, and in English, tailored to each regional audience."
+    }
+  ],
+  "servicesTitle": "Copy That Builds Brands &",
+  "servicesTitleScript": "Drives Engagement.",
+  "servicesIntro": "Scientific precision from a dental background, combined with a sharp creative instinct.",
+  "services": [
+    { "icon": "pen", "title": "Creative Copywriting" },
+    { "icon": "target", "title": "Brand Strategy & Storytelling" },
+    { "icon": "bulb", "title": "Concept Development" },
+    { "icon": "calendar", "title": "Content Strategy & Calendars" },
+    { "icon": "film", "title": "Scriptwriting: Commercial, UGC, EGC" },
+    { "icon": "phone", "title": "Social Media Strategy" },
+    { "icon": "heart", "title": "Healthcare Marketing" }
+  ],
+  "projectsTitle": "Collection of Campaigns,",
+  "projectsTitleScript": "Copy & Content.",
+  "portfolioTitle": "Words that somehow made it",
+  "portfolioTitleScript": "into the world.",
+  "aboutHeading": "Hi, I'm Mahmoud",
+  "about": [
+    "I'm a senior copywriter from Menoufia, Egypt. I've built content strategy and campaigns for brands across Egypt and the GCC, and I've also worked as a freelance social media specialist in the medical field.",
+    "My dental training taught me to be precise. My creative side taught me to make people care. I bring both to every brief."
+  ],
+  "aboutPhotos": ["img/session.jpg", "img/me.jpg"],
+  "stats": [
+    { "value": "50+", "label": "Brands" },
+    { "value": "4+", "label": "Years" },
+    { "value": "5", "label": "Arabic dialects" },
+    { "value": "2", "label": "Languages" }
+  ],
+  "marquee": ["Write", "Plan", "Script", "Teach"],
+  "experienceBackground": "img/session.jpg",
+  "experience": [
+    { "date": "May 2024 – Oct 2025", "role": "Senior Copywriter & Content Creator", "place": "Marketing Agency, Tanta",
+      "text": "Directed content for 40+ brands in healthcare, education, tourism and e-commerce. Wrote UGC/EGC scripts and content calendars for GCC campaigns, and ghostwrote TV commercial scripts." },
+    { "date": "2024 – Nov 2025", "role": "Copywriter", "place": "Neovidia (Remote)",
+      "text": "Wrote campaign copy for tourism, e-learning and Gulf-region clients, plus storytelling social content and product descriptions." },
+    { "date": "Feb 2022 – Present", "role": "Copywriting Instructor", "place": "Courses, Tanta",
+      "text": "Designing and teaching copywriting and content-strategy programs that turn agency practice into practical skills." },
+    { "date": "2020 – 2021", "role": "Content Team Leader", "place": "Faculty of Dentistry, Tanta University",
+      "text": "Led a team of 20–30 across media, design and content for university-wide campaigns." },
+    { "date": "2020 – 2022", "role": "Freelance Copywriter", "place": "Egypt",
+      "text": "Ad scripts and promotional campaigns for student initiatives and online course brands." }
+  ],
+  "details": [
+    { "title": "Industries", "text": "Healthcare, Dental, Education, Tourism, Technology, Furniture & Interior Design, Personal Branding, E-commerce, Digital Marketing." },
+    { "title": "Languages", "text": "Arabic: Native\nEnglish: Professional working proficiency" },
+    { "title": "Education", "text": "Bachelor of Dental Surgery (BDS)\nFaculty of Dentistry, Tanta University\n2020 – 2025 (Internship Year)" }
+  ],
+  "email": "mahmoud101farag@gmail.com",
+  "phone": "01095391297",
+  "whatsapp": "201095391297",
+  "linkedin": "https://www.linkedin.com/in/mahmoud-farag-001610228/",
+  "location": "Shebeen El Kom, Menoufia, Egypt"
+}
