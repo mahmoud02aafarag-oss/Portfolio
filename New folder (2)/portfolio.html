@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="loading">
+
+<div class="page-head wrap">
+  <div class="kicker fu">Portfolio</div>
+  <h1 class="split" id="pfTitle"></h1>
+</div>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="filters fu" id="filters" role="tablist"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<script src="assets/common.js"></script>
+<script>
+App.loadData().then(({S,P})=>{
+const {$,$$,esc}=App;
+App.chrome(S,{id:'portfolio',title:'Portfolio'});
+$('#pfTitle').innerHTML=`${esc(S.portfolioTitle||'Selected work')}<br><span class="script">${esc(S.portfolioTitleScript||'')}</span>`;
+
+// filters are built automatically from the categories written on each project
+const cats=[];P.forEach(p=>p.categories.forEach(c=>{if(!cats.includes(c))cats.push(c)}));
+const count=c=>P.filter(p=>p.categories.includes(c)).length;
+$('#filters').innerHTML=`<button class="on" data-f="*" role="tab">All<small>${P.length}</small></button>`+
+  cats.map(c=>`<button data-f="${esc(c)}" role="tab">${esc(c)}<small>${count(c)}</small></button>`).join('');
+
+$('#grid').innerHTML=P.length?P.map((p,i)=>`<div class="grid-item" data-cats="${esc(JSON.stringify(p.categories))}"><div class="fl" style="--d:${(i%3)*.15}s">
+  ${App.card(p)}
+  <div class="cats">${p.categories.map(c=>`<span>${esc(c)}</span>`).join('')}</div></div></div>`).join('')
+  :'<p class="empty">No projects yet.</p>';
+
+const items=$$('.grid-item');
+const apply=f=>{
+  items.forEach(el=>{const show=f==='*'||JSON.parse(el.dataset.cats).includes(f);
+    if(show){el.classList.remove('gone');requestAnimationFrame(()=>el.classList.remove('out'))}
+    else{el.classList.add('out');setTimeout(()=>{if(el.classList.contains('out'))el.classList.add('gone')},450)}});
+};
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  $$('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;apply(f);history.replaceState(null,'',f==='*'?location.pathname:'#'+encodeURIComponent(f))});
+// open a category from the URL, e.g. portfolio.html#Social%20Media
+const h=decodeURIComponent(location.hash.slice(1));if(h&&cats.includes(h))$(`#filters button[data-f="${CSS.escape(h)}"]`)?.click();
+App.start();
+});
+</script>
+</body>
+</html>
