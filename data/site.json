@@ -1,7 +1,7 @@
 {
   "name": "Mahmoud Farag",
   "title": "Mahmoud Farag | Senior Copywriter",
-  "description": "Senior Copywriter, Creative Content Strategist and Brand Storyteller. 4+ years, 50+ brands across Egypt and the GCC.",
+  "description": "Senior Copywriter, Creative Content Strategist and Brand Storyteller. 4+ years, 40+ brands across Egypt and the GCC.",
   "cv": "",
   "hero": [
     {
@@ -9,7 +9,7 @@
       "position": "center 20%",
       "role": "Senior Copywriter | Creative Content Strategist | Brand Storyteller",
       "heading": "Words That Build Brands",
-      "text": "Senior copywriter with 4+ years of campaigns for 50+ brands across Egypt and the GCC: Saudi Arabia, UAE and Iraq."
+      "text": "Senior copywriter with 4+ years of campaigns for 40+ brands across Egypt and the GCC: Saudi Arabia, UAE and Iraq."
     },
     {
       "image": "img/session.jpg",
@@ -23,7 +23,7 @@
       "position": "center 40%",
       "role": "Arabic (Native) | English (Professional)",
       "heading": "Every Market Gets Its Own Voice",
-      "text": "Copy in Fusha, Egyptian, Saudi, Iraqi and Kuwaiti Arabic, and in English, tailored to each regional audience."
+      "text": "Copy in Fusha, Egyptian and Saudi Arabic, and in English, tailored to each regional audience."
     }
   ],
   "servicesTitle": "Copy That Builds Brands &",
@@ -49,14 +49,16 @@
   ],
   "aboutPhotos": ["img/session.jpg", "img/me.jpg"],
   "stats": [
-    { "value": "50+", "label": "Brands" },
+    { "value": "40+", "label": "Brands" },
     { "value": "4+", "label": "Years" },
-    { "value": "5", "label": "Arabic dialects" },
+    { "value": "2", "label": "Arabic dialects" },
     { "value": "2", "label": "Languages" }
   ],
   "marquee": ["Write", "Plan", "Script", "Teach"],
   "experienceBackground": "img/session.jpg",
   "experience": [
+    { "date": "Dec 2026 – Present", "role": "Marketing Manager", "place": "Nassar Dental Clinics, Shebin El-Kom",
+      "text": "Running the clinic's marketing: strategy, content plan, reel scripts and campaign messaging for implants and orthodontics." },
     { "date": "May 2024 – Oct 2025", "role": "Senior Copywriter & Content Creator", "place": "Marketing Agency, Tanta",
       "text": "Directed content for 40+ brands in healthcare, education, tourism and e-commerce. Wrote UGC/EGC scripts and content calendars for GCC campaigns, and ghostwrote TV commercial scripts." },
     { "date": "2024 – Nov 2025", "role": "Copywriter", "place": "Neovidia (Remote)",
@@ -74,8 +76,8 @@
     { "title": "Education", "text": "Bachelor of Dental Surgery (BDS)\nFaculty of Dentistry, Tanta University\n2020 – 2025 (Internship Year)" }
   ],
   "email": "mahmoud101farag@gmail.com",
-  "phone": "01095391297",
-  "whatsapp": "201095391297",
+  "phone": "01041442668",
+  "whatsapp": "201041442668",
   "linkedin": "https://www.linkedin.com/in/mahmoud-farag-001610228/",
   "location": "Shebeen El Kom, Menoufia, Egypt"
 }
