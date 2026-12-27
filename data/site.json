@@ -5,15 +5,15 @@
   "cv": "",
   "hero": [
     {
-      "image": "img/me.jpg",
-      "position": "center 20%",
+      "image": "img/me-hero.jpg",
+      "position": "77% 20%",
       "role": "Senior Copywriter | Creative Content Strategist | Brand Storyteller",
       "heading": "Words That Build Brands",
       "text": "Senior copywriter with 4+ years of campaigns for 40+ brands across Egypt and the GCC: Saudi Arabia, UAE and Iraq."
     },
     {
       "image": "img/session.jpg",
-      "position": "center 35%",
+      "position": "center 18%",
       "role": "Scriptwriting | Campaigns | Content Calendars",
       "heading": "Scripts for UGC, EGC and TV",
       "text": "From concept to final script: commercials, video, podcast cutdowns and content calendars for multi-country campaigns."
@@ -47,7 +47,7 @@
     "I'm a senior copywriter from Menoufia, Egypt. I've built content strategy and campaigns for brands across Egypt and the GCC, and I've also worked as a freelance social media specialist in the medical field.",
     "My dental training taught me to be precise. My creative side taught me to make people care. I bring both to every brief."
   ],
-  "aboutPhotos": ["img/session.jpg", "img/me.jpg"],
+  "aboutPhotos": ["img/session.jpg", "img/me-about.jpg"],
   "stats": [
     { "value": "40+", "label": "Brands" },
     { "value": "4+", "label": "Years" },
