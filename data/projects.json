@@ -1,13 +1,13 @@
 [
   {
-    "title": "Mr. Nuts – “We'll Make Shebin Happy on the 30th”",
+    "title": "Mr. Nuts – The Birthday We Kept Secret for a Month",
     "categories": [
       "Campaigns",
       "Food & Beverage"
     ],
     "featured": true,
-    "cover": "img/projects/mrnuts-bday-1.jpg",
-    "summary": "A month-long mystery for a first birthday",
+    "cover": "img/projects/logo-mrnuts.jpg",
+    "summary": "One line, no explanation, one month of waiting",
     "description": "Mr. Nuts was turning one. Instead of a birthday post, I planned October as a mystery: one line, “هنفرح شبين يوم 30” (We'll make Shebin happy on the 30th), and no explanation.\n\nThe plan opened with a masked character seen around the city, then skaters handing out samples, before the brand stepped forward as the one behind it. From there it moved into free delivery, a gold-bar draw, a spicy Takis challenge and street interviews, all pointing at one day in front of the shop.\n\nThe TikTok videos posted during the October build-up passed 225K views between them.",
     "client": "Mr. Nuts Roastery",
     "type": "Integrated campaign",
@@ -30,14 +30,14 @@
     "files": []
   },
   {
-    "title": "Some Of – Space Mall Opening",
+    "title": "Some Of – The Opening That Ended in an Apology",
     "categories": [
       "Campaigns",
       "Retail & Beauty"
     ],
     "featured": true,
-    "cover": "img/projects/someof-1.jpg",
-    "summary": "500K+ views on the opening reels",
+    "cover": "img/projects/logo-someof.jpg",
+    "summary": "500K+ views, then a sorry for the crowd",
     "description": "Some Of was opening its fourth branch, inside Space Mall. The name did half the work: “Some Of is coming to fill the Space.”\n\nI wrote the opening plan and the posts: a “where's our next stop?” teaser, the reveal, a 24-hours-to-go reminder, and 1,000 gifts for people who came on the day. The plan also covered in-store games, offers by product category, and ways for the other branches to push the new one.\n\nEight opening reels passed 500K views on Facebook. The next day the brand posted an apology for the crowding, and the offers were extended for two more days.",
     "client": "Some Of",
     "type": "Branch opening campaign",
@@ -68,16 +68,16 @@
     "files": []
   },
   {
-    "title": "Mahmoud Said in Riyadh",
+    "title": "Mahmoud Saeed – “The Fault Isn't in the Market”",
     "categories": [
       "Campaigns",
       "Education"
     ],
     "featured": true,
-    "cover": "img/projects/said-1.jpg",
-    "summary": "A 15-day campaign for the Saudi market",
-    "description": "Mahmoud Said, a marketing consultant, was travelling to Riyadh to offer consultations and workshops. He needed the right business owners to know before he left.\n\nI planned 15 days of posts, video captions and daily stories in Saudi dialect. It starts with a problem (“The fault isn't in the market”), builds authority through stories and a carousel on reading your numbers with AI, and closes on urgency (“Time is running out”).",
-    "client": "Mahmoud Said",
+    "cover": "img/projects/cover-saeed-1.jpg",
+    "summary": "A 15-day campaign before he landed in Riyadh",
+    "description": "Mahmoud Saeed, a marketing consultant, was travelling to Riyadh to offer consultations and workshops. He needed the right business owners to know before he left.\n\nI planned 15 days of posts, video captions and daily stories in Saudi dialect. It starts with a problem (“The fault isn't in the market”), builds authority through stories and a carousel on reading your numbers with AI, and closes on urgency (“Time is running out”).",
+    "client": "Mahmoud Saeed",
     "type": "Personal brand campaign",
     "role": "Campaign plan and copy, Saudi dialect",
     "agency": "",
@@ -94,13 +94,13 @@
     "files": []
   },
   {
-    "title": "Nassar Dental Clinics",
+    "title": "Nassar Dental Clinics – Marketing Run by a Dentist",
     "categories": [
       "Healthcare"
     ],
     "featured": true,
-    "cover": "img/projects/nassar-1.jpg",
-    "summary": "Running marketing for a multi-doctor clinic",
+    "cover": "img/projects/logo-nassar.jpg",
+    "summary": "Strategy, scripts and content for a multi-doctor clinic",
     "description": "I'm the marketing manager at Nassar Dental Clinics in Shebin El-Kom. I took it from an audit and a strategy to a working content system.\n\nThe work covers the content plan, reel scripts for the doctors, campaign messaging for implants and orthodontics, and direction for a new website in Arabic and English.\n\nBeing a dentist helps here. I can sit with a surgeon, understand the case, and turn it into something a patient wants to hear.",
     "client": "Nassar Dental Clinics",
     "type": "Marketing management",
@@ -125,8 +125,8 @@
     "categories": [
       "Scripts"
     ],
-    "featured": true,
-    "cover": "img/projects/icons-1.jpg",
+    "featured": false,
+    "cover": "",
     "summary": "A comedy ad for a production studio",
     "description": "A doctor wants to film content, but not in a studio. He'll do it in his clinic. So a patient arrives in an emergency, and the receptionist, eating crisps, tells him: “Sorry, the doctor has a shoot.”\n\nIt ends with a light stand landing on the doctor's head, and a cut to Icons Studio, where he turns up bandaged and still posing.\n\nThe sketch sells one idea without saying it: film in a place built for filming.",
     "client": "Icons Studio",
@@ -134,22 +134,21 @@
     "role": "Scriptwriter",
     "agency": "",
     "year": "2024",
-    "gallery": [
-      "img/projects/icons-1.jpg"
-    ],
+    "gallery": [],
     "videos": [],
     "links": [],
-    "files": []
+    "files": [],
+    "hidden": true
   },
   {
-    "title": "Denty Clinic",
+    "title": "Denty Clinic – Medical Advice With a Lit Fuse",
     "categories": [
       "Healthcare",
       "Social Media"
     ],
     "featured": true,
-    "cover": "img/projects/denty-1.jpg",
-    "summary": "Dental content people don't scroll past",
+    "cover": "img/projects/logo-denty.jpg",
+    "summary": "Dental content that feels urgent without scaring people",
     "description": "Ongoing content for Dr. Ahmed Gasser's dental center: monthly calendars, reel scripts and awareness posts.\n\nThe aim was to make medical information feel urgent without scaring people. “Why does your dentist ask about your medication?” became a bundle of capsules with a lit fuse. A post on earning a child's trust became a swing made from a tooth.",
     "client": "Denty Clinic, Dr. Ahmed Gasser",
     "type": "Social media content",
@@ -165,22 +164,21 @@
     "files": []
   },
   {
-    "title": "Pizza Slice",
+    "title": "Pizza Slice – The Seafood Came by Boat",
     "categories": [
       "Food & Beverage",
       "Social Media"
     ],
     "featured": true,
-    "cover": "img/projects/slice-1.jpg",
-    "summary": "Selling pizza with small stories",
-    "description": "Monthly content for a Shebin El-Kom pizza place. Each post is one small situation instead of a menu shot: a man sneaking a pizza box through the door becomes “A secret rescue mission for today's lunch”, and the seafood range arrives in a fishing boat.",
+    "cover": "img/projects/logo-slice.jpg",
+    "summary": "Menu launches told as small stories",
+    "description": "Monthly content for a Shebin El-Kom pizza place. Each post is one small situation instead of a menu shot. When the seafood range launched, it didn't sit on a plate: it arrived in a fishing boat.",
     "client": "Pizza Slice",
     "type": "Social media content",
     "role": "Copywriter and content planner",
     "agency": "Mention",
     "year": "2026",
     "gallery": [
-      "img/projects/slice-1.jpg",
       "img/projects/slice-2.jpg",
       "img/projects/slice-3.jpg"
     ],
@@ -189,14 +187,14 @@
     "files": []
   },
   {
-    "title": "Mr. Smash",
+    "title": "Mr. Smash – How We Treat Our Wounds Now",
     "categories": [
       "Food & Beverage",
       "Social Media"
     ],
     "featured": true,
-    "cover": "img/projects/smash-1.jpg",
-    "summary": "How we treat our wounds now",
+    "cover": "img/projects/logo-smash.jpg",
+    "summary": "A burger brand with a sense of humour",
     "description": "Content for a smash burger restaurant with a sense of humour. “How we used to treat our wounds” is a plaster. “How we treat them now” is a burger.\n\nThe same calendar carried a retro newspaper launch for the Old School sandwich and the brand's third birthday.",
     "client": "Mr. Smash",
     "type": "Social media content",
@@ -213,14 +211,14 @@
     "files": []
   },
   {
-    "title": "Monaco Real Estate – Hayat Towers",
+    "title": "Monaco Real Estate – Life Starts Here",
     "categories": [
       "Real Estate",
       "Campaigns"
     ],
     "featured": true,
-    "cover": "img/projects/monaco-1.jpg",
-    "summary": "“Life starts here”",
+    "cover": "img/projects/logo-monaco.jpg",
+    "summary": "Campaign plan and copy for Hayat Towers",
     "description": "Hayat means life in Arabic, so the campaign for Monaco's Hayat Towers became “Life starts here”.\n\nI wrote the campaign plan: audience segments for families, investors and shop owners, a review of the existing content, ten educational property topics, and rewritten captions so each tower and each buyer got a different message.",
     "client": "Monaco Real Estate",
     "type": "Campaign plan and copy",
@@ -237,14 +235,14 @@
     "files": []
   },
   {
-    "title": "Mr. Nuts – Monthly Content",
+    "title": "Mr. Nuts – Money Can't Buy Happiness",
     "categories": [
       "Food & Beverage",
       "Social Media"
     ],
     "featured": false,
-    "cover": "img/projects/mrnuts-1.jpg",
-    "summary": "Everyday jokes that sell snacks",
+    "cover": "img/projects/logo-mrnuts-2.jpg",
+    "summary": "Unless you spend it on chocolate",
     "description": "Between campaigns, Mr. Nuts needed a feed people recognise themselves in. “Money can't buy happiness”, with a character hugging every chocolate in the shop on payday. “A life-changing decision”: candy or marshmallow, asked mid-skydive.",
     "client": "Mr. Nuts Roastery",
     "type": "Social media content",
@@ -260,13 +258,13 @@
     "files": []
   },
   {
-    "title": "Kuku Nuts",
+    "title": "Kuku Nuts – Midterms Need a Working Brain",
     "categories": [
       "Food & Beverage",
       "Social Media"
     ],
-    "featured": false,
-    "cover": "img/projects/kuku-1.jpg",
+    "featured": true,
+    "cover": "img/projects/logo-kuku.jpg",
     "summary": "Nuts, tied to the moment you need them",
     "description": "Monthly calendars for a premium nuts and chocolate shop. The posts link the product to what's going on in people's lives: midterms need a working brain, winter needs something warm in your hands.",
     "client": "Kuku Nuts",
@@ -283,14 +281,14 @@
     "files": []
   },
   {
-    "title": "Hadramout Al-Mohandseen",
+    "title": "Hadramout – Feeding the Whole Family",
     "categories": [
       "Food & Beverage",
       "Social Media"
     ],
     "featured": false,
-    "cover": "img/projects/hadramout-1.jpg",
-    "summary": "Content for a family restaurant",
+    "cover": "img/projects/logo-hadramout.jpg",
+    "summary": "Offers, occasions and an aqiqah guide",
     "description": "Content for a Gulf-style restaurant in Shebin El-Kom, covering offers, occasions and useful guides, such as a simple explainer for families planning an aqiqah.",
     "client": "Hadramout Al-Mohandseen",
     "type": "Social media content",
@@ -307,14 +305,14 @@
     "files": []
   },
   {
-    "title": "Hawawshi Alaa",
+    "title": "Hawawshi Alaa – “Stay With Me in 2027”",
     "categories": [
       "Food & Beverage",
       "Social Media"
     ],
     "featured": false,
-    "cover": "img/projects/alaa-1.jpg",
-    "summary": "A local favourite with its own voice",
+    "cover": "img/projects/logo-alaa.jpg",
+    "summary": "A street favourite with its own voice",
     "description": "Hawawshi Alaa is already loved in Shebin El-Kom, so the content sounds like the street it comes from. New Year's greeting: a hawawshi in a Santa hat saying “Stay with me in 2027”.",
     "client": "Hawawshi Alaa",
     "type": "Social media content",
@@ -330,57 +328,63 @@
     "files": []
   },
   {
-    "title": "S2O Gym – Reel Scripts",
+    "title": "S2O Gym – 20 Reels for People Who Already Lift",
     "categories": [
       "Scripts",
       "Fitness"
     ],
     "featured": false,
-    "cover": "img/projects/s2o-1.jpg",
-    "summary": "20 scripts for people who already train",
+    "cover": "img/projects/logo-s2o.jpg",
+    "summary": "One idea from exercise science in each",
     "description": "Most gym content repeats what lifters already know. This set of 20 reel scripts was written for people who train regularly, each one built on a single idea from exercise science.\n\nEvery script has a hook, body, call to action and visual direction, and can be filmed inside the gym.",
     "client": "S2O Gym",
     "type": "Reel scripts",
     "role": "Scriptwriter",
     "agency": "Mention",
     "year": "2026",
-    "gallery": [
-      "img/projects/s2o-1.jpg"
-    ],
+    "gallery": [],
     "videos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "S2O Gym on Facebook",
+        "url": "https://www.facebook.com/s2o.GYM/"
+      }
+    ],
     "files": []
   },
   {
-    "title": "Smile Heroes – Back to School",
+    "title": "Smile Heroes – The Snacks Are Back",
     "categories": [
       "Healthcare",
       "Campaigns"
     ],
     "featured": false,
-    "cover": "img/projects/smile-1.jpg",
-    "summary": "50 ideas for a children's dental clinic",
+    "cover": "img/projects/logo-smile.jpg",
+    "summary": "A back-to-school campaign aimed at mothers",
     "description": "A back-to-school campaign for a pediatric dental clinic, aimed at mothers two weeks into the term, when the snacks are back.\n\nI wrote 50 post ideas across five themes, from fear of the dentist to school problems and trust, plus five message ads offering half-price check-ups.",
     "client": "Smile Heroes",
     "type": "Campaign idea bank and ad copy",
     "role": "Copywriter",
     "agency": "",
     "year": "2026",
-    "gallery": [
-      "img/projects/smile-1.jpg"
-    ],
+    "gallery": [],
     "videos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "Smile Heroes on Facebook",
+        "url": "https://www.facebook.com/61576436982627/"
+      }
+    ],
     "files": []
   },
   {
-    "title": "My Office – “Your Office Speaks First”",
+    "title": "My Office – Your Office Speaks First",
     "categories": [
       "Retail & Beauty",
       "Campaigns"
     ],
     "featured": false,
-    "cover": "img/projects/myoffice-1.jpg",
+    "cover": "img/projects/logo-myoffice.jpg",
     "summary": "A brand voice for office furniture",
     "description": "My Office sells office furniture, a category full of specs and prices. I wrote a brand series that talks about what an office says about its owner: “مكتبك بيتكلم قبلك”, your office speaks before you do.\n\nIt came with audience segments, positioning and a visual direction for each post.",
     "client": "My Office",
@@ -388,75 +392,77 @@
     "role": "Copywriter and content strategist",
     "agency": "Mention",
     "year": "2026",
-    "gallery": [
-      "img/projects/myoffice-1.jpg"
-    ],
+    "gallery": [],
     "videos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "My Office on Instagram",
+        "url": "https://www.instagram.com/my_office55/"
+      }
+    ],
     "files": []
   },
   {
-    "title": "Delta Market",
+    "title": "Delta Market – What's Your Strangest Sandwich?",
     "categories": [
       "Retail & Beauty",
       "Social Media"
     ],
     "featured": false,
-    "cover": "img/projects/delta-1.jpg",
-    "summary": "Posts made to be answered",
+    "cover": "img/projects/logo-delta.jpg",
+    "summary": "Supermarket posts made to be answered",
     "description": "Engagement and competition posts for a supermarket, built on questions people enjoy answering: which discontinued product would you bring back, and what's the strangest sandwich you make at home?\n\nI also wrote a content review with recommendations, including a monthly offers magazine.",
     "client": "Delta Market",
     "type": "Social media content",
     "role": "Copywriter",
     "agency": "Mention",
     "year": "2026",
-    "gallery": [
-      "img/projects/delta-1.jpg"
-    ],
+    "gallery": [],
     "videos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "Delta Market on Facebook",
+        "url": "https://www.facebook.com/deltamarrket/"
+      }
+    ],
     "files": []
   },
   {
-    "title": "Mahmoud Said – Paid Ads Course Launches",
+    "title": "Mahmoud Saeed – From First Tease to Doors Closed",
     "categories": [
       "Campaigns",
       "Education"
     ],
     "featured": false,
-    "cover": "img/projects/ads-1.jpg",
-    "summary": "Full launch sequences, first tease to doors closed",
+    "cover": "img/projects/cover-saeed-2.jpg",
+    "summary": "Full launch sequences for paid ads courses",
     "description": "Launch copy for paid advertising courses, written as complete sequences: raise a hand, launch, value, handling doubts, scarcity, last 24 hours, closed.\n\nOne sequence runs to 21 posts in Egyptian Arabic. An earlier one was written in Gulf dialect for the Gulf market.",
-    "client": "Mahmoud Said",
+    "client": "Mahmoud Saeed",
     "type": "Course launch campaigns",
     "role": "Copywriter",
     "agency": "",
     "year": "2025",
-    "gallery": [
-      "img/projects/ads-1.jpg"
-    ],
+    "gallery": [],
     "videos": [],
     "links": [],
     "files": []
   },
   {
-    "title": "Sky Wave Tours – Hajj & Umrah",
+    "title": "Sky Wave Tours – Don't Let Worry Stop Your Umrah",
     "categories": [
       "Scripts",
       "Tourism"
     ],
     "featured": false,
-    "cover": "img/projects/skywave-1.jpg",
-    "summary": "Reels that answer the worry first",
+    "cover": "img/projects/logo-skywave.jpg",
+    "summary": "Hajj and Umrah reels that answer the fear first",
     "description": "Scripts and posts for a Hajj and Umrah company. Most first-time pilgrims are anxious before they are excited, so the content starts there: the airports, the crowds, going for the first time.\n\nThe two reels linked here have around 3.3K reactions each on Facebook.",
     "client": "Sky Wave Tours",
     "type": "Reel scripts and posts",
     "role": "Copywriter",
     "agency": "Neovidia",
     "year": "2025",
-    "gallery": [
-      "img/projects/skywave-1.jpg"
-    ],
+    "gallery": [],
     "videos": [],
     "links": [
       {
