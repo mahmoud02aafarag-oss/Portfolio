@@ -44,7 +44,7 @@
   "portfolioTitleScript": "into the world.",
   "aboutHeading": "Hi, I'm Mahmoud",
   "about": [
-    "I'm a senior copywriter from Menoufia, Egypt. I've built content strategy and campaigns for brands across Egypt and the GCC, and I've also worked as a freelance social media specialist in the medical field.",
+    "I'm a senior copywriter from Egypt. I've built content strategy and campaigns for brands across Egypt and the GCC, and I've also worked as a freelance social media specialist in the medical field.",
     "My dental training taught me to be precise. My creative side taught me to make people care. I bring both to every brief."
   ],
   "aboutPhotos": ["img/session.jpg", "img/me-about.jpg"],
@@ -79,5 +79,5 @@
   "phone": "01041442668",
   "whatsapp": "201041442668",
   "linkedin": "https://www.linkedin.com/in/mahmoud-farag-001610228/",
-  "location": "Shebeen El Kom, Menoufia, Egypt"
+  "location": "Egypt"
 }
