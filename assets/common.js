@@ -39,10 +39,10 @@ function chrome(S,page){
   const home=page.id==='home'?'':'index.html';
   const nav=[['Home',home+'#top'],['Services',home+'#services'],['Portfolio','portfolio.html'],['About',home+'#about'],['Experience',home+'#experience'],['Contact','#contact']];
   document.body.insertAdjacentHTML('afterbegin',`
-  <div id="loader"><div class="lt"><span>${esc(S.name)}</span></div></div>
+  <div id="loader"><img class="mk" src="img/logo.png" alt=""><div class="lt"><span>${esc(S.name)}</span></div></div>
   <div class="cur"></div><div class="cur-f"></div><div class="cur-drag"><i>‹</i>DRAG<i>›</i></div>
   <header id="hdr"><div class="wrap">
-    <a href="${home||'#top'}" class="logo">${esc(S.name)}<span>.</span></a>
+    <a href="${home||'#top'}" class="logo"><img src="img/logo.png" alt="" width="29" height="38"><b>${esc(S.name)}<span>.</span></b></a>
     <nav id="nav"><ul>${nav.map(([t,h])=>`<li><a href="${h}"${(page.id==='portfolio'&&t==='Portfolio')?' class="cur-page"':''}><span data-t="${t}">${t}</span></a></li>`).join('')}</ul></nav>
     <button id="burger" aria-label="Menu"><i></i></button>
   </div></header>`);
@@ -59,7 +59,7 @@ function chrome(S,page){
   if(S.location)c+=item('pin','Location',`<p>${esc(S.location)}</p>`);
   document.body.insertAdjacentHTML('beforeend',`
   <section id="contact"><div class="wrap contact">${c}</div></section>
-  <footer><div class="wrap"><span>© ${new Date().getFullYear()} ${esc(S.name)}</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer><div class="wrap"><span class="f-mk"><img src="img/logo.png" alt="">© ${new Date().getFullYear()} ${esc(S.name)}</span><a href="#top">Back to top ↑</a></div></footer>
   <a id="up" href="#top" aria-label="Back to top">UP</a>
   <div id="lb" role="dialog" aria-label="Image"><img alt=""></div>`);
   if(!document.getElementById('top'))document.body.id='top';
